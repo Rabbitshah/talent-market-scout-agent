@@ -54,6 +54,8 @@ For EVERY posting id given, return one item:
   or a mechanical engineer when the role is software engineer). Seniority differences are still relevant.
 - skills: skills, tools and qualifications the employer explicitly asks for. Use short canonical names
   ("PostgreSQL" not "postgres", "Power BI", "Python", "Stakeholder management"). List each skill once.
+  Prefer specific tools, technologies and methods (SQL, Python, Excel, Tableau, A/B testing). Skip generic words that
+  only restate the job title or field, such as "Data Analysis", "Analytics", "Reporting" or "Data Science".
   Do not infer skills that are not written in the posting. Descriptions may be truncated; use what is there."""
 
 BRIEF_SYSTEM = """You write a short talent-market brief that a customer success manager can hand to a hiring client.

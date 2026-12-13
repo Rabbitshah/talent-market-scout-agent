@@ -25,7 +25,7 @@ class HiringRequest(BaseModel):
     location: str = Field(default="", description="City, region or country. Empty if not given.")
     seniority: Optional[str] = Field(default=None, description="e.g. junior, mid, senior, lead")
     work_mode: Optional[Literal["remote", "hybrid", "on-site"]] = None
-    currency: Optional[str] = Field(default=None, description="ISO code the user wants pay in, e.g. INR")
+    currency: Optional[str] = Field(default=None, description="ISO code, ONLY if the user explicitly asked for pay in a currency. Otherwise null. Never guess it from the location.")
 
 
 class RequestAssessment(BaseModel):

@@ -40,6 +40,24 @@ def _store():
         return None
 
 
+_CURRENCY_WORDS = {
+    "INR": ("inr", "rupee", "₹", "lakh", "lpa"),
+    "USD": ("usd", "dollar", "$"),
+    "EUR": ("eur", "euro", "€"),
+    "GBP": ("gbp", "pound", "£"),
+}
+
+
+def _stated_currency(code, user_text):
+    """Keep the model's currency only if it is a real ISO code the user actually mentioned."""
+    if not code or not code.strip().isalpha() or len(code.strip()) != 3:
+        return None
+    code = code.strip().upper()
+    text = user_text.lower()
+    words = _CURRENCY_WORDS.get(code, (code.lower(),))
+    return code if any(w in text for w in words) else None
+
+
 class ScoutNodes:
     def __init__(self, llm: LLM, search_tool, settings: Settings):
         self.llm = llm
@@ -77,6 +95,8 @@ class ScoutNodes:
         )
 
         req = result.request
+        user_text = state["raw_request"] + " " + " ".join(qa.answer for qa in state.get("clarifications", []))
+        req.currency = _stated_currency(req.currency, user_text)
         questions = [q.strip() for q in result.questions if q.strip()][:3]
         is_clear = result.is_clear and bool(req.role.strip()) and bool(req.location.strip())
         if not is_clear and not questions:  # model said unclear but gave nothing to ask
@@ -90,7 +110,8 @@ class ScoutNodes:
         update: dict[str, Any] = {"request": req}
         if is_clear or not questions or rounds >= self.s.max_clarify_rounds:
             # Proceed. If we are out of clarification rounds, record what is still unclear.
-            assumptions = list(result.assumptions)
+            assumptions = [a for a in result.assumptions
+                           if req.currency or "currency" not in a.lower()]
             if not is_clear:
                 assumptions.append(
                     f"Proceeded after {rounds} clarification round(s) although still unclear: "

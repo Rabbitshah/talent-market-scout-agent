@@ -1,0 +1,327 @@
+{
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "seniority": "",
+    "work_mode": "on-site",
+    "currency": null
+  },
+  "summary": "Bangalore shows steady demand for Data Analysts, with 137 active postings distributed across 96 employers including tech firms and global capability centres. Job openings turn over quickly, with two-thirds posted within the last fortnight, focusing primarily on SQL, Business Intelligence, and Power BI. Note that compensation data is limited, as only 5% of postings disclose salary details.",
+  "insights": [
+    {
+      "statement": "Hiring activity is brisk in Bangalore, with 137 relevant postings, 66% of which were listed in the last 14 days and 30% in the last 7 days (median posting age of 9.9 days).",
+      "confidence": "High",
+      "posting_count": 137,
+      "fact_ids": [
+        "D1",
+        "D2"
+      ]
+    },
+    {
+      "statement": "Demand is fragmented across 96 named employers, led by Kroger Capability Center (6 postings), Amazon (4), Eurofins GSC IT DC (3), Cisco (3), and MiQ (3), who together represent 14% of openings.",
+      "confidence": "High",
+      "posting_count": 137,
+      "fact_ids": [
+        "D3"
+      ]
+    },
+    {
+      "statement": "Salary disclosure is very low with only 7 of 137 postings (5%) sharing compensation, reporting a median annual pay of INR 16.0 lakh and a middle 50% range between INR 12.8 lakh and INR 19.2 lakh.",
+      "confidence": "Low",
+      "posting_count": 7,
+      "fact_ids": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "statement": "Core technical requirements center on SQL (9 postings, 7%) and Business Intelligence (9 postings, 7%), followed closely by Power BI (8 postings, 6%) and Python (6 postings, 4%).",
+      "confidence": "High",
+      "posting_count": 137,
+      "fact_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": {
+      "currency": "INR",
+      "period": "annual",
+      "low": 1275000.0,
+      "median": 1600000.0,
+      "high": 1925000.0,
+      "based_on_postings": 7
+    },
+    "salary_note": "Middle 50% of disclosed pay: INR 12.8 lakh to INR 19.2 lakh a year (Low confidence, 7 postings).",
+    "lead_skills": [
+      "SQL",
+      "Business Intelligence",
+      "Power BI",
+      "Python",
+      "AI"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Recent hiring activity is high with 66% of 137 listings published in the last 14 days across 96 employers chasing standard data profiles."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "search_plan": {
+      "title_variants": [
+        "data analyst",
+        "business intelligence analyst",
+        "analytics analyst"
+      ],
+      "where": "Bangalore",
+      "country": "in",
+      "max_days_old": 30,
+      "rationale": "Standard Data Analyst role and direct variants in Bangalore market",
+      "target_postings": 250,
+      "distance_km": null,
+      "attempt": 0
+    },
+    "fetch_retries_used": 0,
+    "postings_fetched": 211,
+    "postings_relevant": 137,
+    "postings_analysed": 137,
+    "assumptions": [
+      "Pay is shown in the local currency of the searched country, per year; hourly x2080, daily x260, monthly x12. Adzuna-estimated salaries are excluded.",
+      "Hiring outlook is judged from demand signals (postings) only; the jobs API has no candidate supply data."
+    ],
+    "warnings": [
+      "Only 5% of postings disclose pay; the salary band may not represent the whole market."
+    ],
+    "model": "google_genai:gemini-3.8-flash",
+    "generated_at": "2026-12-13T09:17:09.603454Z"
+  },
+  "metrics": {
+    "fetched_unique": 211,
+    "relevant": 137,
+    "analysed": 137,
+    "total_available": 201,
+    "share_last_7d": 0.29927007299270075,
+    "share_last_14d": 0.6642335766423357,
+    "median_age_days": 9.9,
+    "top_employers": [
+      [
+        "Kroger Capability Center",
+        6
+      ],
+      [
+        "Amazon",
+        4
+      ],
+      [
+        "Eurofins GSC IT DC",
+        3
+      ],
+      [
+        "Cisco",
+        3
+      ],
+      [
+        "MiQ",
+        3
+      ]
+    ],
+    "top_titles": [
+      [
+        "Data Analyst",
+        15
+      ],
+      [
+        "Senior Data Analyst",
+        7
+      ],
+      [
+        "Business Analyst",
+        4
+      ],
+      [
+        "Data Management Analyst",
+        2
+      ],
+      [
+        "Business Analyst, Global Solutions & Risk Compliance (GSRC)",
+        2
+      ]
+    ],
+    "top_skills": [
+      [
+        "SQL",
+        9
+      ],
+      [
+        "Business Intelligence",
+        9
+      ],
+      [
+        "Power BI",
+        8
+      ],
+      [
+        "Python",
+        6
+      ],
+      [
+        "AI",
+        5
+      ],
+      [
+        "Data modeling",
+        3
+      ],
+      [
+        "Data governance",
+        3
+      ],
+      [
+        "GIS",
+        3
+      ],
+      [
+        "Power Query",
+        2
+      ],
+      [
+        "PySpark",
+        2
+      ],
+      [
+        "Data modelling",
+        2
+      ],
+      [
+        "Data quality",
+        2
+      ],
+      [
+        "Data warehousing",
+        2
+      ],
+      [
+        "Dashboard development",
+        2
+      ],
+      [
+        "Machine Learning",
+        2
+      ]
+    ],
+    "pay": {
+      "currency": "INR",
+      "period": "annual",
+      "n_disclosed": 7,
+      "disclosure_share": 0.051094890510948905,
+      "median": 1600000.0,
+      "p25": 1275000.0,
+      "p75": 1925000.0,
+      "n_converted": 0,
+      "n_outliers_dropped": 0,
+      "n_predicted_excluded": 0
+    },
+    "facts": [
+      {
+        "id": "D1",
+        "text": "137 relevant postings after removing duplicates and off-target jobs (211 unique postings fetched; Adzuna reports 201 matches for the main search)",
+        "n_postings": 137,
+        "kind": "demand"
+      },
+      {
+        "id": "D2",
+        "text": "30% of postings are from the last 7 days and 66% from the last 14 days (median age 9.9 days)",
+        "n_postings": 137,
+        "kind": "demand"
+      },
+      {
+        "id": "D3",
+        "text": "Top hiring employers: Kroger Capability Center (6), Amazon (4), Eurofins GSC IT DC (3), Cisco (3), MiQ (3); the top 5 account for 14% of postings across 96 named employers",
+        "n_postings": 137,
+        "kind": "demand"
+      },
+      {
+        "id": "T1",
+        "text": "Most common posting titles: Data Analyst (15), Senior Data Analyst (7), Business Analyst (4), Data Management Analyst (2), Business Analyst, Global Solutions & Risk Compliance (GSRC) (2)",
+        "n_postings": 137,
+        "kind": "titles"
+      },
+      {
+        "id": "P1",
+        "text": "7 of 137 postings (5%) disclose pay",
+        "n_postings": 137,
+        "kind": "pay"
+      },
+      {
+        "id": "P2",
+        "text": "Median annual pay INR 16.0 lakh; middle 50% INR 12.8 lakh to INR 19.2 lakh (from 7 postings; 0 converted from hourly/monthly; 0 outliers dropped)",
+        "n_postings": 7,
+        "kind": "pay"
+      },
+      {
+        "id": "S1",
+        "text": "SQL is asked for in 9 of 137 analysed postings (7%)",
+        "n_postings": 137,
+        "kind": "skills"
+      },
+      {
+        "id": "S2",
+        "text": "Business Intelligence is asked for in 9 of 137 analysed postings (7%)",
+        "n_postings": 137,
+        "kind": "skills"
+      },
+      {
+        "id": "S3",
+        "text": "Power BI is asked for in 8 of 137 analysed postings (6%)",
+        "n_postings": 137,
+        "kind": "skills"
+      },
+      {
+        "id": "S4",
+        "text": "Python is asked for in 6 of 137 analysed postings (4%)",
+        "n_postings": 137,
+        "kind": "skills"
+      },
+      {
+        "id": "S5",
+        "text": "AI is asked for in 5 of 137 analysed postings (4%)",
+        "n_postings": 137,
+        "kind": "skills"
+      },
+      {
+        "id": "S6",
+        "text": "Data modeling is asked for in 3 of 137 analysed postings (2%)",
+        "n_postings": 137,
+        "kind": "skills"
+      },
+      {
+        "id": "S7",
+        "text": "Data governance is asked for in 3 of 137 analysed postings (2%)",
+        "n_postings": 137,
+        "kind": "skills"
+      },
+      {
+        "id": "S8",
+        "text": "GIS is asked for in 3 of 137 analysed postings (2%)",
+        "n_postings": 137,
+        "kind": "skills"
+      },
+      {
+        "id": "S9",
+        "text": "Power Query is asked for in 2 of 137 analysed postings (1%)",
+        "n_postings": 137,
+        "kind": "skills"
+      },
+      {
+        "id": "S10",
+        "text": "PySpark is asked for in 2 of 137 analysed postings (1%)",
+        "n_postings": 137,
+        "kind": "skills"
+      }
+    ]
+  }
+}

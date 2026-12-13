@@ -8,3 +8,8 @@ __pycache__/
 # The assessment brief is confidential and must not be committed
 *Assessment*.pdf
 *.pdf
+
+# Personal study notes, never publish
+EXPLAINER.md
+
+.DS_Store

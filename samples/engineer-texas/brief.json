@@ -1,0 +1,348 @@
+{
+  "request": {
+    "role": "Software Engineer",
+    "location": "Texas",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null
+  },
+  "summary": "The Texas software engineering market shows steady hiring momentum with 236 analysed postings distributed across 107 named employers. Demand is prominently skewed toward AI, machine learning, and DevOps capability alongside classic software development skills. Compensation transparency is limited, as only 11% of postings disclose salary details.",
+  "insights": [
+    {
+      "statement": "Hiring activity in Texas is highly active and recent, with 44% of 236 analysed postings published within the last 7 days and 67% within the last 14 days across 107 named employers.",
+      "confidence": "High",
+      "posting_count": 236,
+      "fact_ids": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "statement": "The top 5 hiring employers—DataAnnotation (26 postings), Elastic (22), Capital One (7), Judge Group, Inc. (6), and Housecall Pro (6)—represent 28% of all postings.",
+      "confidence": "High",
+      "posting_count": 236,
+      "fact_ids": [
+        "D3"
+      ]
+    },
+    {
+      "statement": "AI and Machine Learning lead candidate requirements, appearing in 27% (64 postings) and 13% (30 postings) of listings respectively, followed by DevOps in 12% (29 postings).",
+      "confidence": "High",
+      "posting_count": 236,
+      "fact_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "statement": "Core development languages and data tools remain heavily requested, led by Java in 11% (25 postings), Python in 10% (24 postings), and Elasticsearch in 8% (18 postings).",
+      "confidence": "High",
+      "posting_count": 236,
+      "fact_ids": [
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "statement": "Pay disclosure is sparse with only 11% (27 of 236 postings) providing salary figures; among those, the median annual pay is USD 150,000, with the middle 50% ranging from USD 122,400 to USD 192,200.",
+      "confidence": "Medium",
+      "posting_count": 27,
+      "fact_ids": [
+        "P1",
+        "P2"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "annual",
+      "low": 122400.0,
+      "median": 150000.0,
+      "high": 192200.0,
+      "based_on_postings": 27
+    },
+    "salary_note": "Middle 50% of disclosed pay: USD 122,400 to USD 192,200 a year (Medium confidence, 27 postings).",
+    "lead_skills": [
+      "AI",
+      "Machine Learning",
+      "DevOps",
+      "Java",
+      "Python"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "With 44% of 236 postings published in the last 7 days across 107 employers, hiring managers face active competition for engineering talent in Texas."
+  },
+  "run_notes": {
+    "questions_asked": [
+      {
+        "question": "Which engineering discipline do you need (e.g., Software Engineer, Civil Engineer, Mechanical Engineer, or Electrical Engineer)?",
+        "answer": "Software"
+      },
+      {
+        "question": "Which city or metro area in Texas are you hiring in (e.g., Austin, Dallas, Houston, San Antonio, or statewide)?",
+        "answer": "statewide"
+      }
+    ],
+    "search_plan": {
+      "title_variants": [
+        "software engineer",
+        "software developer",
+        "full stack engineer",
+        "backend engineer"
+      ],
+      "where": "Texas",
+      "country": "us",
+      "max_days_old": 30,
+      "rationale": "Searching for software engineering positions across Texas, including developer and full-stack variants.",
+      "target_postings": 250,
+      "distance_km": null,
+      "attempt": 0
+    },
+    "fetch_retries_used": 0,
+    "postings_fetched": 240,
+    "postings_relevant": 236,
+    "postings_analysed": 236,
+    "assumptions": [
+      "Searching statewide in Texas as specified by the user",
+      "Pay is shown in the local currency of the searched country, per year; hourly x2080, daily x260, monthly x12. Adzuna-estimated salaries are excluded.",
+      "Hiring outlook is judged from demand signals (postings) only; the jobs API has no candidate supply data."
+    ],
+    "warnings": [
+      "Only 11% of postings disclose pay; the salary band may not represent the whole market."
+    ],
+    "model": "google_genai:gemini-3.6-flash",
+    "generated_at": "2026-12-12T07:31:24.961542Z"
+  },
+  "metrics": {
+    "fetched_unique": 240,
+    "relevant": 236,
+    "analysed": 236,
+    "total_available": 4038,
+    "share_last_7d": 0.4449152542372881,
+    "share_last_14d": 0.6652542372881356,
+    "median_age_days": 7.7,
+    "top_employers": [
+      [
+        "DataAnnotation",
+        26
+      ],
+      [
+        "Elastic",
+        22
+      ],
+      [
+        "Capital One",
+        7
+      ],
+      [
+        "Judge Group, Inc.",
+        6
+      ],
+      [
+        "Housecall Pro",
+        6
+      ]
+    ],
+    "top_titles": [
+      [
+        "Full Stack Engineer",
+        13
+      ],
+      [
+        "Software Developer",
+        12
+      ],
+      [
+        "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        6
+      ],
+      [
+        "Software Engineer",
+        6
+      ],
+      [
+        "Full Stack Software Developer (part-time work from home) - AI Trainer",
+        6
+      ]
+    ],
+    "top_skills": [
+      [
+        "AI",
+        64
+      ],
+      [
+        "Machine Learning",
+        30
+      ],
+      [
+        "DevOps",
+        29
+      ],
+      [
+        "Java",
+        25
+      ],
+      [
+        "Python",
+        24
+      ],
+      [
+        "Elasticsearch",
+        18
+      ],
+      [
+        "Microservices",
+        13
+      ],
+      [
+        "TypeScript",
+        12
+      ],
+      [
+        "AWS",
+        12
+      ],
+      [
+        "Angular",
+        12
+      ],
+      [
+        "REST APIs",
+        12
+      ],
+      [
+        "C++",
+        11
+      ],
+      [
+        "Cloud",
+        11
+      ],
+      [
+        "APIs",
+        11
+      ],
+      [
+        "React",
+        10
+      ]
+    ],
+    "pay": {
+      "currency": "USD",
+      "period": "annual",
+      "n_disclosed": 27,
+      "disclosure_share": 0.11440677966101695,
+      "median": 150000.0,
+      "p25": 122400.0,
+      "p75": 192200.0,
+      "n_converted": 0,
+      "n_outliers_dropped": 3,
+      "n_predicted_excluded": 209
+    },
+    "facts": [
+      {
+        "id": "D1",
+        "text": "236 relevant postings after removing duplicates and off-target jobs (240 unique postings fetched; Adzuna reports 4038 matches for the main search)",
+        "n_postings": 236,
+        "kind": "demand"
+      },
+      {
+        "id": "D2",
+        "text": "44% of postings are from the last 7 days and 67% from the last 14 days (median age 7.7 days)",
+        "n_postings": 236,
+        "kind": "demand"
+      },
+      {
+        "id": "D3",
+        "text": "Top hiring employers: DataAnnotation (26), Elastic (22), Capital One (7), Judge Group, Inc. (6), Housecall Pro (6); the top 5 account for 28% of postings across 107 named employers",
+        "n_postings": 236,
+        "kind": "demand"
+      },
+      {
+        "id": "T1",
+        "text": "Most common posting titles: Full Stack Engineer (13), Software Developer (12), Full Stack Software Engineer (part-time work from home) - AI Trainer (6), Software Engineer (6), Full Stack Software Developer (part-time work from home) - AI Trainer (6)",
+        "n_postings": 236,
+        "kind": "titles"
+      },
+      {
+        "id": "P1",
+        "text": "27 of 236 postings (11%) disclose pay; 209 more carry Adzuna-estimated salaries, which are excluded",
+        "n_postings": 236,
+        "kind": "pay"
+      },
+      {
+        "id": "P2",
+        "text": "Median annual pay USD 150,000; middle 50% USD 122,400 to USD 192,200 (from 27 postings; 0 converted from hourly/monthly; 3 outliers dropped)",
+        "n_postings": 27,
+        "kind": "pay"
+      },
+      {
+        "id": "S1",
+        "text": "AI is asked for in 64 of 236 analysed postings (27%)",
+        "n_postings": 236,
+        "kind": "skills"
+      },
+      {
+        "id": "S2",
+        "text": "Machine Learning is asked for in 30 of 236 analysed postings (13%)",
+        "n_postings": 236,
+        "kind": "skills"
+      },
+      {
+        "id": "S3",
+        "text": "DevOps is asked for in 29 of 236 analysed postings (12%)",
+        "n_postings": 236,
+        "kind": "skills"
+      },
+      {
+        "id": "S4",
+        "text": "Java is asked for in 25 of 236 analysed postings (11%)",
+        "n_postings": 236,
+        "kind": "skills"
+      },
+      {
+        "id": "S5",
+        "text": "Python is asked for in 24 of 236 analysed postings (10%)",
+        "n_postings": 236,
+        "kind": "skills"
+      },
+      {
+        "id": "S6",
+        "text": "Elasticsearch is asked for in 18 of 236 analysed postings (8%)",
+        "n_postings": 236,
+        "kind": "skills"
+      },
+      {
+        "id": "S7",
+        "text": "Microservices is asked for in 13 of 236 analysed postings (6%)",
+        "n_postings": 236,
+        "kind": "skills"
+      },
+      {
+        "id": "S8",
+        "text": "TypeScript is asked for in 12 of 236 analysed postings (5%)",
+        "n_postings": 236,
+        "kind": "skills"
+      },
+      {
+        "id": "S9",
+        "text": "AWS is asked for in 12 of 236 analysed postings (5%)",
+        "n_postings": 236,
+        "kind": "skills"
+      },
+      {
+        "id": "S10",
+        "text": "Angular is asked for in 12 of 236 analysed postings (5%)",
+        "n_postings": 236,
+        "kind": "skills"
+      }
+    ]
+  }
+}

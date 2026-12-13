@@ -116,3 +116,12 @@ def test_structured_output_retries_malformed_then_falls_back():
     assert attempts["main"] == 3 and attempts["fb"] == 1
     with pytest.raises(ValidationError):
         LLM(Model(False, "solo")).structured(Out).invoke("hi")
+
+
+def test_currency_kept_only_when_user_stated_it():
+    from scout.nodes import _stated_currency
+    assert _stated_currency("null", "Data Analyst, Bangalore") is None
+    assert _stated_currency("INR", "Data Analyst, Bangalore") is None
+    assert _stated_currency("INR", "Data Analyst, Bangalore, pay in rupees") == "INR"
+    assert _stated_currency("usd", "show salaries in USD") == "USD"
+    assert _stated_currency(None, "anything") is None
